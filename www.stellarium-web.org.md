@@ -8,6 +8,6 @@ Rußi©°ჼ ₽re$eჼ₽€3ENიTь
 
 https://stellarium-web.org/
 
-харошые ©очки
+харошые ©очки ჩიმი Multiples наша NASA врелахун©
 
 https://www.omsystembolaget.se/foretagsfakta/systembolaget-i-siffror/forsaljningsstatistik/
