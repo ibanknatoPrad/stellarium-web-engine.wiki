@@ -7,3 +7,7 @@ Rußi©°ჼ ₽re$eჼ₽€3ENიTь
 П@ЛУбi т, ზედვე ... სტოლს გავშლით, საყვინი არ გვექნება ხშირად ... მივაჩერდებით ზექსის შემდეგ ცას და გავადოლებთ ... green ₽EA©E
 
 https://stellarium-web.org/
+
+харошые ©очки
+
+https://www.omsystembolaget.se/foretagsfakta/systembolaget-i-siffror/forsaljningsstatistik/
